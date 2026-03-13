@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+训练集/
+测试集/
+datasets/
+runs/
+
+yolo26n.pt
+
